@@ -1,7 +1,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#eeecf8,#14112b);--ink:light-dark(#1a1640,#ece9ff);--soft:light-dark(#4d4780,#b7b0e8);--deep:#2b2370;--lilac:light-dark(#d9d4f5,#2a2457);--card:light-dark(#fff,#1d1940);--line:light-dark(#cfc9ef,#3a3470);--r:#e2382f;--o:#f08a24;--y:#f4c51f;--g:#3aa655;--b:#2f7de1}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.px{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;line-height:1.1;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3,.px{font-family:"Archivo",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.1;text-wrap:balance}
 a{color:inherit}
 .rainbow{height:10px;background:linear-gradient(90deg,var(--r) 0 20%,var(--o) 0 40%,var(--y) 0 60%,var(--g) 0 80%,var(--b) 0)}
 nav{background:var(--deep);color:#fff}

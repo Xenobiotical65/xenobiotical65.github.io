@@ -12,12 +12,12 @@
 <meta name="claude:search" content="Vetrina di tutti i giochi e programmi pubblicati su itch.io da Xenobiotical: titoli per Commodore 65, Commodore 64, Amiga, NYX e PC. Si sfogliano schede a forma di dischetto, si filtra per tipo e piattaforma, si cerca per nome e si apre la pagina itch.io. Stile retrocomputing con un computer anni '90 disegnato e una striscia arcobaleno.">
 <link rel="alternate" type="application/atom+xml" title="Blog di Xenobiotical" href="/blog/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 /* VOICE: affettuoso e orgoglioso, una vetrina da fiera del retrocomputing
    IDEA: il catalogo-espositore di dischetti di una software house del 1991
    PICTURE: un computer a cuneo con striscia arcobaleno e monitor che carica il catalogo
-   COLOUR and TYPE: blu Commodore profondo, lilla di supporto, arcobaleno come accento; Pixelify Sans + Atkinson Hyperlegible
+   COLOUR and TYPE: blu Commodore profondo, lilla di supporto, arcobaleno come accento; Archivo per i titoli, Atkinson Hyperlegible per il testo, IBM Plex Mono sullo schermo
    LAYOUT: hero a tutta banda, in evidenza, poi espositore filtrabile a griglia, footer */
 :root{color-scheme:light dark;
 --bg:light-dark(#eeecf8,#14112b);--ink:light-dark(#1a1640,#ece9ff);--soft:light-dark(#4d4780,#b7b0e8);
@@ -25,8 +25,8 @@
 --r:#e2382f;--o:#f08a24;--y:#f4c51f;--g:#3aa655;--b:#2f7de1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.px{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3,.px{font-family:"Archivo",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.05;text-wrap:balance;margin:0}
 a{color:inherit}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -43,7 +43,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 .hero p{font-size:18px;color:#d6d1ff;max-width:34em}
 .stats{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
 .stat{background:var(--deep2);border-radius:10px;padding:12px 16px;min-width:110px}
-.stat b{display:block;font:700 32px/1 "Pixelify Sans",monospace}
+.stat b{display:block;font:800 32px/1 "Archivo",system-ui,sans-serif;font-variant-numeric:lining-nums tabular-nums}
 .stat span{font-size:14px;color:#cfc9ff}
 .cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;background:var(--y);color:#1a1640;font-weight:700;text-decoration:none}
 .cta:hover{background:#ffd84a}.cta:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--o);outline-offset:2px}
@@ -90,7 +90,7 @@ select.search{flex:0 1 200px}
 .cover{aspect-ratio:2/3;border-radius:4px 10px 10px 4px;padding:18px 16px 16px 24px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;box-shadow:0 12px 24px rgb(0 0 0/.35);text-decoration:none;overflow:hidden}
 .cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:rgb(0 0 0/.25)}
 .cover::after{content:"";position:absolute;left:24px;right:16px;bottom:52px;height:6px;background:linear-gradient(90deg,var(--r) 0 20%,var(--o) 0 40%,var(--y) 0 60%,var(--g) 0 80%,var(--b) 0)}
-.cover b{font:700 21px/1.1 "Pixelify Sans",monospace;text-wrap:balance}.cover small{font-size:13px;opacity:.9}
+.cover b{font:800 21px/1.15 "Archivo",system-ui,sans-serif;text-wrap:balance}.cover small{font-size:13px;opacity:.9}
 .cover span{font-size:14px;opacity:.85;line-height:1.3}
 .book .ed{display:flex;flex-wrap:wrap;gap:8px}
 .book .ed a{font-size:14px;font-weight:700;min-height:36px;display:inline-flex;align-items:center;padding:0 12px;border-radius:999px;background:var(--deep2);color:#fff;text-decoration:none}
@@ -129,7 +129,7 @@ small{font-size:13px}
 <rect x="128" y="10" width="304" height="6" rx="3" fill="#fff" opacity=".6"/>
 <rect x="148" y="28" width="264" height="182" rx="10" fill="#1b1550"/>
 <rect x="156" y="36" width="248" height="166" rx="6" fill="url(#scr)"/>
-<g font-family="Pixelify Sans, monospace" font-size="13" fill="#b9b0ff">
+<g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" fill="#b9b0ff">
 <text x="168" y="58">READY.</text>
 <text x="168" y="78">LOAD "XENOBIOTICAL",8</text>
 <text x="168" y="98">SEARCHING FOR XENOBIOTICAL</text>
@@ -154,7 +154,7 @@ small{font-size:13px}
 <g><rect x="408" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="434" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="460" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="486" y="306" width="22" height="16" rx="3" fill="#7a7488"/></g>
 <g><rect x="420" y="334" width="10" height="34" fill="#e2382f"/><rect x="432" y="334" width="10" height="34" fill="#f08a24"/><rect x="444" y="334" width="10" height="34" fill="#f4c51f"/><rect x="456" y="334" width="10" height="34" fill="#3aa655"/><rect x="468" y="334" width="10" height="34" fill="#2f7de1"/></g>
 <rect x="488" y="352" width="22" height="6" rx="2" fill="#e2382f"/>
-<g transform="translate(470 150) rotate(-12)"><rect width="74" height="78" rx="4" fill="#2b2b33"/><rect x="14" y="0" width="44" height="26" fill="#9aa0ab"/><rect x="40" y="4" width="10" height="18" fill="#2b2b33"/><rect x="8" y="38" width="58" height="36" rx="2" fill="#f4c51f"/><text x="37" y="61" text-anchor="middle" font-family="Pixelify Sans, monospace" font-size="11" fill="#1a1640">C65</text></g>
+<g transform="translate(470 150) rotate(-12)"><rect width="74" height="78" rx="4" fill="#2b2b33"/><rect x="14" y="0" width="44" height="26" fill="#9aa0ab"/><rect x="40" y="4" width="10" height="18" fill="#2b2b33"/><rect x="8" y="38" width="58" height="36" rx="2" fill="#f4c51f"/><text x="37" y="61" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="11" fill="#1a1640">C65</text></g>
 </svg>
 </div></header>
 <div class="rainbow"></div>
@@ -262,9 +262,9 @@ const wrapT=(t,n)=>{const w=t.replace(/ – .*/,"").split(" ");const L=[];let c=
 const disk=g=>{const col=COL[g.pl[0]||"none"];const L=wrapT(g.t,13);const y0=150-(L.length-1)*11;
 return `<svg class="disk" viewBox="0 0 320 250" aria-hidden="true"><rect width="320" height="250" fill="${col}" opacity=".16"/>
 <g transform="translate(70 14) rotate(${(g.i%5)-2} 90 110)"><rect width="180" height="222" rx="8" fill="#26222f"/><rect x="40" y="0" width="100" height="62" rx="3" fill="#a9afba"/><rect x="104" y="8" width="22" height="46" fill="#26222f"/><rect x="18" y="86" width="144" height="124" rx="4" fill="#fbf8ef"/><rect x="18" y="86" width="144" height="16" rx="4" fill="${col}"/>
-<text x="90" y="98" text-anchor="middle" font-family="Pixelify Sans,monospace" font-size="10" fill="#fff">${esc(g.k==="g"?"GIOCO":"SOFTWARE")}</text>
-${L.map((l,j)=>`<text x="90" y="${y0+j*22-14}" text-anchor="middle" font-family="Pixelify Sans,monospace" font-weight="700" font-size="17" fill="#1a1640">${esc(l)}</text>`).join("")}
-<text x="90" y="200" text-anchor="middle" font-family="Pixelify Sans,monospace" font-size="10" fill="#6b6578">${esc(g.pl.map(p=>P[p]).slice(0,2).join(" · ")||"itch.io")}</text></g></svg>`};
+<text x="90" y="98" text-anchor="middle" font-family="Archivo,sans-serif" font-size="10" fill="#fff">${esc(g.k==="g"?"GIOCO":"SOFTWARE")}</text>
+${L.map((l,j)=>`<text x="90" y="${y0+j*22-14}" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="700" font-size="17" fill="#1a1640">${esc(l)}</text>`).join("")}
+<text x="90" y="200" text-anchor="middle" font-family="Archivo,sans-serif" font-size="10" fill="#6b6578">${esc(g.pl.map(p=>P[p]).slice(0,2).join(" · ")||"itch.io")}</text></g></svg>`};
 const tags=g=>`<div class="tags">${[g.genre,...g.pl.map(p=>P[p])].map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>`;
 const card=g=>`<a class="fcard" href="${esc(g.url)}" target="_blank" rel="noopener"><span class="cv">${disk(g)}${IMG[g.s]?`<img src="https://img.itch.zone/${esc(IMG[g.s])}" alt="Copertina di ${esc(g.t)}" loading="lazy" width="315" height="250" onerror="this.remove()">`:""}</span><div class="body"><h3>${esc(g.t)}</h3><p>${esc(g.d)}</p>${tags(g)}<div class="row"><span class="price">${esc(g.price||"Vedi prezzo")}</span><span class="go">Apri su itch.io ↗</span></div></div></a>`;
 const $=id=>document.getElementById(id);
