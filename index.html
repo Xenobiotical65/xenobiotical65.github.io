@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xenobiotical – giochi e software</title>
+<meta name="description" content="Il catalogo completo dei giochi e del software di Xenobiotical su itch.io: Commodore 65, Commodore 64, Amiga, NYX e PC.">
+<meta property="og:title" content="Xenobiotical – giochi e software">
+<meta property="og:image" content="https://img.itch.zone/aW1nLzMzNTIxNzE2LnBuZw==/315x250%23c/GYD%2B3m.png">
+<meta name="claude:search" content="Vetrina di tutti i giochi e programmi pubblicati su itch.io da Xenobiotical: titoli per Commodore 65, Commodore 64, Amiga, NYX e PC. Si sfogliano schede a forma di dischetto, si filtra per tipo e piattaforma, si cerca per nome e si apre la pagina itch.io. Stile retrocomputing con un computer anni '90 disegnato e una striscia arcobaleno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: affettuoso e orgoglioso, una vetrina da fiera del retrocomputing
+   IDEA: il catalogo-espositore di dischetti di una software house del 1991
+   PICTURE: un computer a cuneo con striscia arcobaleno e monitor che carica il catalogo
+   COLOUR and TYPE: blu Commodore profondo, lilla di supporto, arcobaleno come accento; Pixelify Sans + Atkinson Hyperlegible
+   LAYOUT: hero a tutta banda, in evidenza, poi espositore filtrabile a griglia, footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#eeecf8,#14112b);--ink:light-dark(#1a1640,#ece9ff);--soft:light-dark(#4d4780,#b7b0e8);
+--deep:#2b2370;--deep2:#3d3393;--lilac:light-dark(#d9d4f5,#2a2457);--card:light-dark(#fff,#1d1940);--line:light-dark(#cfc9ef,#3a3470);
+--r:#e2382f;--o:#f08a24;--y:#f4c51f;--g:#3aa655;--b:#2f7de1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.px{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.rainbow{height:10px;background:linear-gradient(90deg,var(--r) 0 20%,var(--o) 0 40%,var(--y) 0 60%,var(--g) 0 80%,var(--b) 0)}
+nav{background:var(--deep);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px)}
+nav .brand{font-size:22px}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{text-decoration:none;opacity:.9;padding:10px 0}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,58px)}
+.hero p{font-size:18px;color:#d6d1ff;max-width:34em}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.stat{background:var(--deep2);border-radius:10px;padding:12px 16px;min-width:110px}
+.stat b{display:block;font:700 32px/1 "Pixelify Sans",monospace}
+.stat span{font-size:14px;color:#cfc9ff}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;background:var(--y);color:#1a1640;font-weight:700;text-decoration:none}
+.cta:hover{background:#ffd84a}.cta:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.art{width:100%;height:auto;display:block}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cursor{animation:none}}
+.sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.sec-h h2{font-size:clamp(28px,3.6vw,40px)}
+.sec-h p{margin:0;color:var(--soft)}
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
+.fcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgb(20 10 80/.18)}
+.fcard{transition:transform .2s,box-shadow .2s}
+@media(prefers-reduced-motion:reduce){.fcard{transition:none}.fcard:hover{transform:none}}
+.fcard .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.fcard h3{font-size:20px}
+.fcard p{margin:0;font-size:15px;color:var(--soft)}
+.cv{position:relative;display:block}.cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.disk{display:block;width:100%;height:auto;background:var(--lilac)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.search{flex:1 1 220px;max-width:360px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+select.search{flex:0 1 200px}
+.count{color:var(--soft);font-size:15px;margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tag{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--lilac);color:var(--ink);white-space:nowrap}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
+.price{font-weight:700;white-space:nowrap}
+.go{font-size:14px;font-weight:700;color:var(--b);white-space:nowrap}
+:root[data-theme=dark] .go{color:#8fb8ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go{color:#8fb8ff}}
+.empty{padding:40px;text-align:center;border:2px dashed var(--line);border-radius:14px;color:var(--soft)}
+.about{background:var(--lilac)}
+.about .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.about h3{font-size:22px;margin-bottom:8px}
+.about p{margin:0}
+footer{background:var(--deep);color:#d6d1ff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+small{font-size:13px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.about .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.search{max-width:none}}
+</style>
+</head>
+<body>
+<div class="rainbow"></div>
+<nav><div class="wrap"><span class="brand px">Xenobiotical</span>
+<div class="links"><a href="#evidenza">In evidenza</a><a href="#catalogo">Catalogo</a><a href="#piattaforme">Piattaforme</a><a href="https://xenobiotical.itch.io" target="_blank" rel="noopener">itch.io ↗</a></div></div></nav>
+
+<header class="hero band"><div class="wrap">
+<div>
+<h1>Giochi e software nuovi per computer che amiamo da sempre</h1>
+<p>Platform gotici, avventure dipinte, sparatutto, sistemi operativi ed emulatori: il catalogo completo di Xenobiotical su itch.io, scritto da zero per Commodore 65, Commodore 64, Amiga e PC.</p>
+<div class="stats" id="stats"></div>
+<a class="cta" href="#catalogo">Sfoglia il catalogo ↓</a>
+</div>
+<svg class="art" viewBox="0 0 560 420" role="img" aria-label="Un computer anni Novanta con striscia arcobaleno e un monitor che carica il catalogo">
+<defs>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3fb0"/><stop offset="1" stop-color="#2f2688"/></linearGradient>
+<linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe4"/><stop offset="1" stop-color="#cfc8b5"/></linearGradient>
+<linearGradient id="mon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e4d6"/><stop offset="1" stop-color="#bdb5a0"/></linearGradient>
+</defs>
+<ellipse cx="280" cy="398" rx="250" ry="16" fill="#0d0a2a" opacity=".45"/>
+<rect x="128" y="10" width="304" height="236" rx="18" fill="url(#mon)"/>
+<rect x="128" y="10" width="304" height="6" rx="3" fill="#fff" opacity=".6"/>
+<rect x="148" y="28" width="264" height="182" rx="10" fill="#1b1550"/>
+<rect x="156" y="36" width="248" height="166" rx="6" fill="url(#scr)"/>
+<g font-family="Pixelify Sans, monospace" font-size="13" fill="#b9b0ff">
+<text x="168" y="58">READY.</text>
+<text x="168" y="78">LOAD "XENOBIOTICAL",8</text>
+<text x="168" y="98">SEARCHING FOR XENOBIOTICAL</text>
+<text x="168" y="118">LOADING</text>
+<text x="168" y="138" id="scrA">50 PRODUZIONI TROVATE</text>
+<text x="168" y="158">READY.</text>
+<rect class="cursor" x="168" y="166" width="10" height="14" fill="#b9b0ff"/>
+</g>
+<rect x="156" y="36" width="248" height="60" rx="6" fill="#fff" opacity=".05"/>
+<rect x="250" y="246" width="60" height="26" fill="#b1a993"/>
+<rect x="210" y="268" width="140" height="10" rx="4" fill="#a39b85"/>
+<path d="M30 300 L60 276 H500 L530 300 V372 Q530 384 518 384 H42 Q30 384 30 372 Z" fill="url(#case)"/>
+<path d="M60 276 H500 L530 300 H30 Z" fill="#fffaf0" opacity=".7"/>
+<g id="keys">
+<g fill="#4a4458">
+<rect x="58" y="306" width="22" height="16" rx="3"/><rect x="84" y="306" width="22" height="16" rx="3"/><rect x="110" y="306" width="22" height="16" rx="3"/><rect x="136" y="306" width="22" height="16" rx="3"/><rect x="162" y="306" width="22" height="16" rx="3"/><rect x="188" y="306" width="22" height="16" rx="3"/><rect x="214" y="306" width="22" height="16" rx="3"/><rect x="240" y="306" width="22" height="16" rx="3"/><rect x="266" y="306" width="22" height="16" rx="3"/><rect x="292" y="306" width="22" height="16" rx="3"/><rect x="318" y="306" width="22" height="16" rx="3"/><rect x="344" y="306" width="22" height="16" rx="3"/><rect x="370" y="306" width="22" height="16" rx="3"/>
+<rect x="66" y="326" width="22" height="16" rx="3"/><rect x="92" y="326" width="22" height="16" rx="3"/><rect x="118" y="326" width="22" height="16" rx="3"/><rect x="144" y="326" width="22" height="16" rx="3"/><rect x="170" y="326" width="22" height="16" rx="3"/><rect x="196" y="326" width="22" height="16" rx="3"/><rect x="222" y="326" width="22" height="16" rx="3"/><rect x="248" y="326" width="22" height="16" rx="3"/><rect x="274" y="326" width="22" height="16" rx="3"/><rect x="300" y="326" width="22" height="16" rx="3"/><rect x="326" y="326" width="22" height="16" rx="3"/><rect x="352" y="326" width="40" height="16" rx="3"/>
+<rect x="110" y="348" width="230" height="16" rx="3"/>
+</g>
+<g fill="#6b6578"><rect x="58" y="306" width="22" height="4" rx="2"/></g>
+</g>
+<g><rect x="408" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="434" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="460" y="306" width="22" height="16" rx="3" fill="#7a7488"/><rect x="486" y="306" width="22" height="16" rx="3" fill="#7a7488"/></g>
+<g><rect x="420" y="334" width="10" height="34" fill="#e2382f"/><rect x="432" y="334" width="10" height="34" fill="#f08a24"/><rect x="444" y="334" width="10" height="34" fill="#f4c51f"/><rect x="456" y="334" width="10" height="34" fill="#3aa655"/><rect x="468" y="334" width="10" height="34" fill="#2f7de1"/></g>
+<rect x="488" y="352" width="22" height="6" rx="2" fill="#e2382f"/>
+<g transform="translate(470 150) rotate(-12)"><rect width="74" height="78" rx="4" fill="#2b2b33"/><rect x="14" y="0" width="44" height="26" fill="#9aa0ab"/><rect x="40" y="4" width="10" height="18" fill="#2b2b33"/><rect x="8" y="38" width="58" height="36" rx="2" fill="#f4c51f"/><text x="37" y="61" text-anchor="middle" font-family="Pixelify Sans, monospace" font-size="11" fill="#1a1640">C65</text></g>
+</svg>
+</div></header>
+<div class="rainbow"></div>
+
+<section class="band" id="evidenza"><div class="wrap">
+<div class="sec-h"><h2>In evidenza</h2><p>Quattro titoli da cui cominciare</p></div>
+<div class="feat" id="feat"></div>
+</div></section>
+
+<section class="band" id="catalogo" style="padding-top:0"><div class="wrap">
+<div class="sec-h"><h2>Il catalogo completo</h2><p>Ogni scheda apre la pagina su itch.io</p></div>
+<div class="tools">
+<div class="chips" id="cats" role="group" aria-label="Tipo"></div>
+<input class="search" id="q" type="search" placeholder="Cerca un titolo…" aria-label="Cerca un titolo">
+<select class="search" id="plat" aria-label="Piattaforma"></select>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band about" id="piattaforme"><div class="wrap">
+<div><h3>Commodore 65</h3><p>Il computer che Commodore non mise mai in commercio, finalmente con una ludoteca: giochi, un sistema operativo a finestre, strumenti di grafica e musica, e l'emulatore SixtyFive per giocarci su Windows e Linux.</p></div>
+<div><h3>Commodore 64 e Amiga</h3><p>Nuovi titoli e utility per le macchine classiche: un BASIC esteso con compilatore, un sistema a finestre per il C64 Ultimate, rompicapo per Amiga ECS/AGA e strumenti per i dischi CD32 e CDTV.</p></div>
+<div><h3>NYX e PC</h3><p>NYX è il prototipo a 32 bit del 1993 ricostruito con il suo emulatore, con avventure dipinte a mano. Per PC ci sono action-platform, scacchi animati e i cataloghi per collezionisti.</p></div>
+</div></section>
+
+<div class="rainbow"></div>
+<footer class="band"><div class="wrap">
+<span class="px" style="font-size:20px">Xenobiotical su <a href="https://xenobiotical.itch.io" target="_blank" rel="noopener">xenobiotical.itch.io</a></span>
+<small>Prezzi in dollari come mostrati su itch.io a dicembre 2026; possono cambiare con sconti e bundle.</small>
+</div></footer>
+
+<script>
+{
+const P={c65:"Commodore 65",c64:"Commodore 64",amiga:"Amiga",nyx:"NYX",pc:"PC",web:"Browser"};
+const G=[
+["cpretrosoft-collection-c65","CPRetrosoft Collection per Commodore 65","Un unico installer per Windows: l'emulatore SixtyFive 3.1 più tutti i giochi e i programmi CPRetrosoft per il C65.","s","Raccolta","$9.99",["c65","pc"]],
+["fata-morgana-commodore-65","FATA MORGANA","Disco demo: il chip grafico VIC-III del C65 oltre i 128 K. Un mondo gigante a 256 colori, colori impossibili, 640×400.","s","Demo","",["c65"]],
+["liceo-commodore-65","LICEO","Cinque anni in un liceo italiano, 1989-1994: un'avventura a scelte per il Commodore 65, in cinque lingue.","g","Avventura","$2",["c65"]],
+["os65-sistema-operativo-a-finestre-per-commodore-65","OS 65 2.0","Un sistema operativo grafico per il Commodore 65, con Sibilla, l'assistente che parla.","s","Sistema operativo","$7.99",["c65"]],
+["pennello-65","Pennello 65","Un vero programma di grafica su Commodore 65 ed emulatore SixtyFive.","s","Grafica","$2",["c65"]],
+["officina-65-shoot-em-up-for-commodore-65","Officina 65","Costruisci il tuo sparatutto verticale per il C65: disegna, crea le mappe, prova ed esporta, senza scrivere codice.","s","Game maker","$6.90",["c65"]],
+["motore-65","Motore 65","Il motore per i giochi del Commodore 65, in assembly 4510.","s","Game engine","$3",["c65"]],
+["corso-di-programmazione-per-commodore-65","Corso di programmazione per Commodore 65","Il corso su tre dischi: BASIC 10, linguaggio macchina e giochi.","s","Didattica","$6.99",["c65"]],
+["tris","Tris","Il classico tris, il gioco del filetto.","g","Rompicapo","$1",[]],
+["nekros-the-game","Nekros","Uno sparatutto nel labirinto per il C65: uno o due giocatori, sulla stessa macchina oppure online con SixtyFive.","g","Sparatutto","$1",["c65"]],
+["affinit-di-coppia-per-commodore-65","Sintonia","Affinità di coppia per Commodore 65.","g","Quiz di coppia","$1",["c65"]],
+["lincanto-di-circe-porci-a-bordo","L'incanto di Circe – Porci a bordo!","Avventura punta e clicca in cinque capitoli, scritta da zero per il Commodore 65: pirati, porci e la maga Circe.","g","Avventura","$5",["c65"]],
+["sorpasso-corsa-di-macchine","Sorpasso","Corse arcade in pseudo-3D per Commodore 65.","g","Corse","$1",["c65"]],
+["fischio-dinizio-soccer-game","Fischio d'inizio","Calcio dall'alto e carriera da allenatore, scritto da zero per il Commodore 65.","g","Sport","$2",["c65"]],
+["hangman-65-limpiccato-commodore-65","Hangman 65 – L'impiccato","Il gioco dell'impiccato per Commodore 65.","g","Rompicapo","$1",["c65"]],
+["giardino-di-pietra-commodore-64","Giardino di pietra (C64)","Rompicapo di specchi e raggi di luna per Commodore 64, scritto in BASIC 10/64 PLUS.","g","Rompicapo","$1",["c64"]],
+["giardino-di-pietra-amiga-ecsaga","Giardino di pietra (Amiga)","Il rompicapo di specchi e raggi di luna per Amiga; su AGA la luce invade il giardino.","g","Rompicapo","$2",["amiga"]],
+["cprsoft-masterizza","CPRsoft Masterizza","Crea dischi per Amiga CD32 e CDTV che fanno davvero il boot.","s","Utility","$1",["amiga","pc"]],
+["cprsoft-32","CPRsoft 32","Hemera-32, il Workshop a finestre per il CD32: in ROM o da un CD avviabile.","s","Sistema operativo","$5",["amiga","pc"]],
+["battaglia-navale","Battaglia navale","Il mio gioco del 1990 per Commodore 64, finalmente pubblicato. Ora anche per Commodore 65.","g","Strategia","",["c64","c65"]],
+["vesper-la-nona-campana","VESPER – La nona campana","Un action-platform gotico disegnato a mano in sei atti: tre campioni, sei boss, una campana da spezzare.","g","Azione","$3.99",["pc"]],
+["hypnos-la-villa-dei-papaveri-nyx-edition","HYPNOS – La villa dei papaveri","Settembre 1911: in una villa sul lago nessuno si sveglia da tre giorni. Avventura punta e clicca dipinta per il NYX.","g","Avventura","$2.99",["nyx","web"]],
+["commodore-64-the-myste","La cassetta del mistero","Roma, 2060: il nonno lascia alla famiglia una cassetta per C64 del 1982. Avventura testuale con scene dipinte per il NYX.","g","Avventura","$3.99",["nyx"]],
+["erebo-the-realm-of-shadow","EREBO – The realm of shadow","Una lanterna, un gatto e l'ultima luce del mondo. Azione a scorrimento dipinta per il NYX.","g","Avventura","$1",["nyx"]],
+["lumino-i-sei-rintocchi","LUMINO – I sei rintocchi","Un platform gotico-cartoon: riporta i sei rintocchi della mezzanotte e rimetti a letto un intero villaggio.","g","Platform","$4",[]],
+["cprsoft-nyx-emulator","CPRsoft NYX emulator","Il computer a 32 bit del 1993, prototipo, ricostruito con il suo sistema operativo, BASIC, strumenti e giochi.","s","Emulatore","$2.99",["nyx","pc"]],
+["leterredelsolemorente","Le terre del sole morente","Azione per SixtyFive: cieli a 256 colori, sei livelli di parallasse, 50 sprite, due SID in stereo e un loader classico.","g","Azione","$6",["c65"]],
+["kernel-war-commodore-65-sixtyfive-emulator-edition","Kernel War (C65)","Scacchi animati per il Commodore 65 e l'emulatore SixtyFive.","g","Scacchi","$1",["c65"]],
+["kernel-war","KERNEL WAR","Scacchi animati: i computer d'epoca contro le intelligenze artificiali.","g","Scacchi","$7",["pc"]],
+["cpros-64-windows-multitasking-and-basic-11-for-the-commodore-64-ultimate","CPR/OS 64","Il sistema operativo a finestre per il Commodore 64 Ultimate: multitasking e BASIC 11.","s","Sistema operativo","$2",["c64"]],
+["cprsoft-softcatalogo","CPRsoft SoftCatalogo","Il catalogo del tuo software, d'epoca e moderno: versioni, chiavi di attivazione, foto e licenze.","s","Catalogo","$3",["pc"]],
+["prisma-65","PRISMA 65","Il Commodore 65 diventa un desktop: finestre, multitasking, CPRsoft BASIC con grafica e suono in una ROM da 128 KB.","s","Sistema operativo","$1",["c65"]],
+["retrocatalogo","RetroCatalogo","Il catalogo della tua collezione di computer d'epoca: schede, restauri, mostre, PDF e PowerPoint.","s","Catalogo","$3",["pc"]],
+["under-10","UNDER 10 – Gioca leale","Calcio a 5 per bambini, con il fair play dentro il gioco.","g","Sport","$1",["pc"]],
+["check-up-65-complete-diagnostics-for-the-commodore-65","CHECK-UP 65","Diagnostica completa per il Commodore 65: prova tutto e produce un referto.","s","Diagnostica","$11",["c65"]],
+["keelbreaker-a-shootem-up-for-the-commodore-65","KEELBREAKER (C65)","Lungo lo scafo di una corazzata grande come una città: sei sezioni, sei grandi bersagli, quattro brani. Su C65 reale o SixtyFive.","g","Sparatutto","$1",["c65"]],
+["karl-copy-199","Karl-Copy 1.99","Il copiatore di dischi per Commodore 64, Commodore 65 e Amiga.","s","Utility","$3",["c64","c65","amiga"]],
+["sixtyfive-disk-d81-image-manager-for-the-commodore-65","SixtyFive Disk","Gestore delle immagini disco D81 per il Commodore 65.","s","Utility","$1",["c65","pc"]],
+["giny-the-night-of-the-pumpkins","GINY – La notte delle zucche","Un tenero platform di Halloween per il C65: aiuta una zucchetta a riaccendere tutte le zucche spente dalla strega.","g","Platform","$2",["c65"]],
+["sidthesizer-a-stereo-sid-tracker-for-the-commodore-65","SIDthesizer","Sei voci sui due SID del Commodore 65, in stereo: un tracker con 31 strumenti, 16 effetti e nove brani demo.","s","Musica","$1",["c65"]],
+["desk65-windowing-desktop-and-paint-program-for-the-commodore-65","DESK65","Desktop a finestre e programma di disegno per il Commodore 65.","s","Grafica","$1",["c65"]],
+["ravenmoor","RAVENMOOR","Horror gotico su un vero Commodore 65, con un filmato introduttivo e un finale a 640×200.","g","Platform","$5",["c65"]],
+["sixtyfive","SixtyFive – Emulatore Commodore 65 3.1","Un emulatore del Commodore 65, con la ROM libera OpenROM 65 inclusa.","s","Emulatore","$8.99",["c65","pc"]],
+["keelbreaker","KEELBREAKER","Un solo nemico, grande quanto il gioco.","g","Sparatutto","$4.99",["pc"]],
+["tommaso","Tommaso and the lost sunshards","Sei mondi, sei boss, un ciuccio magico: riporta la luce nel cielo!","g","Platform","$1",[]],
+["vael","Vael – Blood of the eclipse","Un action-platform in spirito Amiga sotto un'eclissi senza fine, dove si colpisce a tempo di musica.","g","Azione","",[]],
+["linfo","Linfo","Un viaggio attraverso il sistema immunitario: un platform educativo.","g","Educativo","$4",[]],
+["basic-1064-and-compiler","BASIC 10/64 e compilatore","Il BASIC 10 del Commodore 65 (quasi) sul Commodore 64, ora con un compilatore fino a 40 volte più veloce.","s","Linguaggio","$4.99",["c64","pc"]],
+["agamor-curse-beneath-giza","Agamor: curse beneath Giza","Un cupo action-platform egizio con combattimenti duri, trappole mortali, boss epici e filmati.","g","Azione","$1",[]],
+["the-cursed-kingdom","The cursed kingdom","Un action-platform gotico in pixel art. Rialzati, cavaliere.","g","Azione","$1",["pc"]]
+].map(([s,t,d,k,genre,price,pl],i)=>({s,t,d,k,genre,price,pl,i,url:"https://xenobiotical.itch.io/"+s}));
+const IMG={"cpretrosoft-collection-c65":"aW1nLzMzNTIxNzE2LnBuZw==/315x250%23c/GYD%2B3m.png","fata-morgana-commodore-65":"aW1nLzMzNTIxNDE4LnBuZw==/315x250%23c/%2FSEfFD.png","liceo-commodore-65":"aW1nLzMzNTIxMTY4LnBuZw==/315x250%23c/RRbOCr.png","os65-sistema-operativo-a-finestre-per-commodore-65":"aW1nLzMzMzQ2MDA2LnBuZw==/315x250%23c/cj4riv.png","pennello-65":"aW1nLzMzMjM2MzAxLnBuZw==/315x250%23c/hwkIMf.png","officina-65-shoot-em-up-for-commodore-65":"aW1nLzMzMTQ0MDc1LnBuZw==/315x250%23c/zU%2FyKA.png","motore-65":"aW1nLzMyNTQ3OTg5LnBuZw==/315x250%23c/wKqqSN.png","corso-di-programmazione-per-commodore-65":"aW1nLzMyNTQ3NjgwLnBuZw==/315x250%23c/fVH%2BMO.png","tris":"aW1nLzMyNTQ3MzI3LnBuZw==/315x250%23c/Ca6OZ0.png","nekros-the-game":"aW1nLzMyNTIzMDAxLnBuZw==/315x250%23c/DFOCbN.png","affinit-di-coppia-per-commodore-65":"aW1nLzMyNDAzNzUzLnBuZw==/315x250%23c/3sJEfy.png","lincanto-di-circe-porci-a-bordo":"aW1nLzMyNDAzNTkxLnBuZw==/315x250%23c/jqt9N%2B.png","sorpasso-corsa-di-macchine":"aW1nLzMyMzE5NjkzLnBuZw==/315x250%23c/hmC8x%2F.png","fischio-dinizio-soccer-game":"aW1nLzMyMzE4MjQyLnBuZw==/315x250%23c/QhB744.png","hangman-65-limpiccato-commodore-65":"aW1nLzMyMzE2Mzg4LnBuZw==/315x250%23c/my9lXi.png","giardino-di-pietra-commodore-64":"aW1nLzMxOTg3NTU5LnBuZw==/315x250%23c/R7EI9d.png","giardino-di-pietra-amiga-ecsaga":"aW1nLzMxOTg3MjEwLnBuZw==/315x250%23c/AejEqF.png","cprsoft-masterizza":"aW1nLzMxOTczMzI3LnBuZw==/315x250%23c/o7iZI9.png","cprsoft-32":"aW1nLzMxOTcyNjkyLnBuZw==/315x250%23c/udw9E6.png","battaglia-navale":"aW1nLzMxOTcwNDU1LnBuZw==/315x250%23c/KjVoif.png","vesper-la-nona-campana":"aW1nLzMxOTM4MzAxLnBuZw==/315x250%23c/ge73Cx.png","hypnos-la-villa-dei-papaveri-nyx-edition":"aW1nLzMxOTAzODU3LnBuZw==/315x250%23c/1u0Yqw.png","commodore-64-the-myste":"aW1nLzMxOTAzNjY5LnBuZw==/315x250%23c/Qct4y8.png","erebo-the-realm-of-shadow":"aW1nLzMxNzc0NTIwLnBuZw==/315x250%23c/dHz7Oz.png","lumino-i-sei-rintocchi":"aW1nLzMxNzQzNDI4LnBuZw==/315x250%23c/YSVD81.png","cprsoft-nyx-emulator":"aW1nLzMxNzI4Njc4LnBuZw==/315x250%23c/FHZpR3.png","leterredelsolemorente":"aW1nLzMxNTc5MTUyLnBuZw==/315x250%23c/jWEDjF.png","kernel-war-commodore-65-sixtyfive-emulator-edition":"aW1nLzMxNTcxMzE3LnBuZw==/315x250%23c/l%2FDKkL.png","kernel-war":"aW1nLzMxNTQ2ODgwLnBuZw==/315x250%23c/5QpPNL.png","cpros-64-windows-multitasking-and-basic-11-for-the-commodore-64-ultimate":"aW1nLzMxNDA4MzUwLnBuZw==/315x250%23c/12DDR1.png","cprsoft-softcatalogo":"aW1nLzMxMzY0NTUwLnBuZw==/315x250%23c/eY%2BvVM.png","prisma-65":"aW1nLzMxMzY0MDY0LnBuZw==/315x250%23c/mxwY8w.png","retrocatalogo":"aW1nLzMxMzUwOTg4LnBuZw==/315x250%23c/FUwo3B.png","under-10":"aW1nLzMxMjk3NTc5LnBuZw==/315x250%23c/TnJMwf.png","check-up-65-complete-diagnostics-for-the-commodore-65":"aW1nLzMxMTgxNzMzLnBuZw==/315x250%23c/Rq19ji.png","keelbreaker-a-shootem-up-for-the-commodore-65":"aW1nLzMxMTY3OTA1LnBuZw==/315x250%23c/jYUxdW.png","karl-copy-199":"aW1nLzMyOTgxMjU1LnBuZw==/315x250%23c/ZoR5Za.png","sixtyfive-disk-d81-image-manager-for-the-commodore-65":"aW1nLzMxMDkzODE0LnBuZw==/315x250%23c/qehz4e.png","giny-the-night-of-the-pumpkins":"aW1nLzMxMDM1MTc1LnBuZw==/315x250%23c/zhuXqs.png","sidthesizer-a-stereo-sid-tracker-for-the-commodore-65":"aW1nLzMwOTgxNjY0LnBuZw==/315x250%23c/GQ7EKV.png","desk65-windowing-desktop-and-paint-program-for-the-commodore-65":"aW1nLzMwOTgxNTI1LnBuZw==/315x250%23c/ge6UoC.png","ravenmoor":"aW1nLzMwOTgxMTgyLnBuZw==/315x250%23c/3FnY9b.png","sixtyfive":"aW1nLzMyMzE3MjgwLnBuZw==/315x250%23c/VWE1J8.png","keelbreaker":"aW1nLzMwODA0ODEyLnBuZw==/315x250%23c/aP%2B8NJ.png","tommaso":"aW1nLzMwNTQ1NDQ4LnBuZw==/315x250%23c/S40yoH.png","vael":"aW1nLzMwMzgzNTg0LnBuZw==/315x250%23c/rD3bH4.png","linfo":"aW1nLzMwMzE5MjU2LnBuZw==/315x250%23c/%2B9bzSN.png","basic-1064-and-compiler":"aW1nLzMxMjY2MjEwLnBuZw==/315x250%23c/n9pFlr.png","agamor-curse-beneath-giza":"aW1nLzMwMjMyMDI3LnBuZw==/315x250%23c/on%2FLOS.png","the-cursed-kingdom":"aW1nLzMwMTMyNzY4LnBuZw==/315x250%23c/eVHHgD.png"};
+const FEAT=["cpretrosoft-collection-c65","vesper-la-nona-campana","hypnos-la-villa-dei-papaveri-nyx-edition","sixtyfive"];
+const COL={c65:"#e2382f",c64:"#2f7de1",amiga:"#f08a24",nyx:"#3aa655",pc:"#8a5cf0",web:"#3aa655",none:"#7a7488"};
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wrapT=(t,n)=>{const w=t.replace(/ – .*/,"").split(" ");const L=[];let c="";for(const x of w){if((c+" "+x).trim().length>n&&c){L.push(c);c=x}else c=(c+" "+x).trim()}L.push(c);return L.slice(0,3)};
+const disk=g=>{const col=COL[g.pl[0]||"none"];const L=wrapT(g.t,13);const y0=150-(L.length-1)*11;
+return `<svg class="disk" viewBox="0 0 320 250" aria-hidden="true"><rect width="320" height="250" fill="${col}" opacity=".16"/>
+<g transform="translate(70 14) rotate(${(g.i%5)-2} 90 110)"><rect width="180" height="222" rx="8" fill="#26222f"/><rect x="40" y="0" width="100" height="62" rx="3" fill="#a9afba"/><rect x="104" y="8" width="22" height="46" fill="#26222f"/><rect x="18" y="86" width="144" height="124" rx="4" fill="#fbf8ef"/><rect x="18" y="86" width="144" height="16" rx="4" fill="${col}"/>
+<text x="90" y="98" text-anchor="middle" font-family="Pixelify Sans,monospace" font-size="10" fill="#fff">${esc(g.k==="g"?"GIOCO":"SOFTWARE")}</text>
+${L.map((l,j)=>`<text x="90" y="${y0+j*22-14}" text-anchor="middle" font-family="Pixelify Sans,monospace" font-weight="700" font-size="17" fill="#1a1640">${esc(l)}</text>`).join("")}
+<text x="90" y="200" text-anchor="middle" font-family="Pixelify Sans,monospace" font-size="10" fill="#6b6578">${esc(g.pl.map(p=>P[p]).slice(0,2).join(" · ")||"itch.io")}</text></g></svg>`};
+const tags=g=>`<div class="tags">${[g.genre,...g.pl.map(p=>P[p])].map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>`;
+const card=g=>`<a class="fcard" href="${esc(g.url)}" target="_blank" rel="noopener"><span class="cv">${disk(g)}${IMG[g.s]?`<img src="https://img.itch.zone/${esc(IMG[g.s])}" alt="Copertina di ${esc(g.t)}" loading="lazy" width="315" height="250" onerror="this.remove()">`:""}</span><div class="body"><h3>${esc(g.t)}</h3><p>${esc(g.d)}</p>${tags(g)}<div class="row"><span class="price">${esc(g.price||"Vedi prezzo")}</span><span class="go">Apri su itch.io ↗</span></div></div></a>`;
+const $=id=>document.getElementById(id);
+const nG=G.filter(g=>g.k==="g").length,nS=G.length-nG,nC=G.filter(g=>g.pl.includes("c65")).length;
+$("stats").innerHTML=[[G.length,"produzioni"],[nG,"giochi"],[nS,"programmi"],[nC,"per Commodore 65"]].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+$("scrA").textContent=G.length+" PRODUZIONI TROVATE";
+$("feat").innerHTML=FEAT.map(s=>card(G.find(g=>g.s===s))).join("");
+const CATS=[["all","Tutto"],["g","Giochi"],["s","Software e strumenti"]];
+let cat="all",plat="all",q="";
+try{const s=JSON.parse(localStorage.getItem("xeno-f")||"{}");cat=s.cat||cat;plat=s.plat||plat}catch(e){}
+$("plat").innerHTML=`<option value="all">Tutte le piattaforme</option>`+Object.keys(P).map(p=>`<option value="${p}">${P[p]} (${G.filter(g=>g.pl.includes(p)).length})</option>`).join("");
+$("plat").value=plat;
+const drawCats=()=>{$("cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("")};
+const render=()=>{const ql=q.toLowerCase().trim();
+const L=G.filter(g=>(cat==="all"||g.k===cat)&&(plat==="all"||g.pl.includes(plat))&&(!ql||(g.t+" "+g.d+" "+g.genre).toLowerCase().includes(ql)));
+$("count").textContent=L.length===G.length?`Tutte le ${G.length} produzioni, dalla più recente`:`${L.length} di ${G.length} produzioni`;
+$("grid").innerHTML=L.length?L.map(card).join(""):`<div class="empty">Nessun titolo corrisponde. Prova un'altra parola o togli un filtro.</div>`;
+try{localStorage.setItem("xeno-f",JSON.stringify({cat,plat}))}catch(e){}};
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.k;drawCats();render()});
+$("plat").addEventListener("change",e=>{plat=e.target.value;render()});
+$("q").addEventListener("input",e=>{q=e.target.value;render()});
+drawCats();render();
+}
+</script>
+</body>
+</html>
