@@ -1,0 +1,14 @@
+title: Xenobiotical
+description: Giochi e software per Commodore 65, Commodore 64, Amiga, NYX e PC. Novità e diario di sviluppo.
+url: https://xenobiotical65.github.io
+lang: it
+timezone: Europe/Rome
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+exclude:
+  - README.md
+  - COME-SCRIVERE.md

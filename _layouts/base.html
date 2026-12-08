@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} – {% endif %}Xenobiotical</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+<link rel="alternate" type="application/atom+xml" title="Blog di Xenobiotical" href="/blog/feed.xml">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/blog.css">
+</head>
+<body>
+<div class="rainbow"></div>
+<nav><div class="wrap"><a class="brand px" href="/">Xenobiotical</a>
+<div class="links"><a href="/#catalogo">Catalogo</a><a href="/blog/">Blog</a><a href="https://xenobiotical.itch.io" target="_blank" rel="noopener">itch.io ↗</a></div></div></nav>
+<main>{{ content }}</main>
+<div class="rainbow"></div>
+<footer>Xenobiotical · <a href="/blog/feed.xml">Feed RSS del blog</a></footer>
+</body>
+</html>

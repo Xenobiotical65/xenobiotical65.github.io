@@ -1,0 +1,25 @@
+:root{color-scheme:light dark;--bg:light-dark(#eeecf8,#14112b);--ink:light-dark(#1a1640,#ece9ff);--soft:light-dark(#4d4780,#b7b0e8);--deep:#2b2370;--lilac:light-dark(#d9d4f5,#2a2457);--card:light-dark(#fff,#1d1940);--line:light-dark(#cfc9ef,#3a3470);--r:#e2382f;--o:#f08a24;--y:#f4c51f;--g:#3aa655;--b:#2f7de1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.px{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:700;line-height:1.1;text-wrap:balance}
+a{color:inherit}
+.rainbow{height:10px;background:linear-gradient(90deg,var(--r) 0 20%,var(--o) 0 40%,var(--y) 0 60%,var(--g) 0 80%,var(--b) 0)}
+nav{background:var(--deep);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav .brand{font-size:22px;text-decoration:none}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{text-decoration:none;padding:10px 0}
+nav .links a:hover{text-decoration:underline}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+main h1{font-size:clamp(32px,5vw,46px);margin:0 0 8px}
+.meta{color:var(--soft);font-size:15px;margin:0 0 28px}
+article img{max-width:100%;height:auto;border-radius:10px}
+article pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+article blockquote{margin:0;padding:4px 18px;border-left:4px solid var(--o);color:var(--soft)}
+.post{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;text-decoration:none}
+.post:hover{border-color:var(--deep)}
+.post h2{font-size:24px;margin:0 0 4px}
+.post p{margin:6px 0 0;color:var(--soft)}
+.back{display:inline-block;margin-top:36px;font-weight:700}
+a:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+footer{background:var(--deep);color:#d6d1ff;padding:28px max(5vw,16px);text-align:center}

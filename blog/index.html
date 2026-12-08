@@ -1,0 +1,12 @@
+---
+layout: base
+title: Blog
+---
+<h1>Diario di bordo</h1>
+<p class="meta">Novità, uscite, diari di sviluppo e pensieri sul retrocomputing.</p>
+{% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
+{% for post in site.posts %}{% assign m = post.date | date: "%-m" | minus: 1 %}
+<a class="post" href="{{ post.url }}"><h2>{{ post.title }}</h2><span class="meta">{{ post.date | date: "%-d" }} {{ mesi[m] }} {{ post.date | date: "%Y" }}</span><p>{{ post.excerpt | strip_html | truncate: 180 }}</p></a>
+{% else %}
+<p>Ancora nessun articolo.</p>
+{% endfor %}

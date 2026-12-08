@@ -1,0 +1,9 @@
+---
+layout: base
+---
+<article>
+<h1>{{ page.title }}</h1>
+<p class="meta">{% assign m = page.date | date: "%-m" | minus: 1 %}{% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}{{ page.date | date: "%-d" }} {{ mesi[m] }} {{ page.date | date: "%Y" }}</p>
+{{ content }}
+</article>
+<a class="back" href="/blog/">← Tutti gli articoli</a>
